@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Fifths · Music Theory Trainer</title>
+  <meta name="description" content="Learn music theory with spaced repetition, note-reading drills and rated puzzles.">
+  <meta name="theme-color" content="#1d2a3a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Fifths">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/"><span class="logo">5ths</span><span class="brand-name">Fifths</span></a>
+    <div class="stats">
+      <span class="stat" title="Day streak">🔥 <b id="st-streak">0</b></span>
+      <span class="stat" title="Mastery stars">⭐ <b id="st-stars">0</b></span>
+      <a class="stat" href="#/puzzles" title="Puzzle rating">🧩 <b id="st-rating">800</b></a>
+      <span class="stat goal" id="st-goal"><i></i><b id="st-goal-n">0/20</b></span>
+    </div>
+  </header>
+
+  <main id="view"></main>
+
+  <div id="kbwrap" class="kbwrap" hidden>
+    <div class="kb-tools"><button id="mic-btn" class="mic-btn off" hidden>🎤 <span>Mic off</span></button></div>
+    <div id="kb"></div>
+  </div>
+
+  <nav class="tabs">
+    <a href="#/" data-tab="learn"><span>🗺️</span>Learn</a>
+    <a href="#/review" data-tab="review" id="tab-review"><span>🔁</span>Review<i class="badge" hidden>0</i></a>
+    <a href="#/puzzles" data-tab="puzzles"><span>🧩</span>Puzzles</a>
+    <a href="#/practice" data-tab="practice"><span>🎯</span>Practice</a>
+    <a href="#/settings" data-tab="settings"><span>⚙️</span>Settings</a>
+  </nav>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
