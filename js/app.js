@@ -111,6 +111,12 @@ function route() {
   mapView();
 }
 window.addEventListener('hashchange', route);
+// A link to the page you're already on (e.g. "Learn 4 more" or "Try again") doesn't fire
+// hashchange, so re-run the route ourselves.
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#"]');
+  if (a && a.getAttribute('href') === (location.hash || '#/')) { e.preventDefault(); route(); }
+});
 const go = (h) => { if (location.hash === h) route(); else location.hash = h; };
 
 // ---------------- map ----------------
