@@ -1,5 +1,5 @@
 // Offline support: cache the app shell, serve cache-first, refresh in the background.
-const VERSION = 'fifths-v2';
+const VERSION = 'fifths-v3';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'fonts/notation.woff2',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',

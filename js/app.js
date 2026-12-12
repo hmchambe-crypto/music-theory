@@ -193,7 +193,8 @@ function nodeView(id) {
   view.innerHTML = `
     <a class="back" href="#/">‹ Skill map</a>
     <div class="node-head"><div class="ico big">${iconHTML(n.icon)}</div><div><h1>${n.title}</h1><p class="muted">${n.blurb}</p>
-      <div class="prog wide"><i style="width:${p.frac * 100}%"></i></div><div class="small muted">${p.seen} of ${p.total} learned · ${'★'.repeat(p.stars)}${'☆'.repeat(3 - p.stars)}</div></div></div>
+      <div class="prog wide"><i style="width:${p.frac * 100}%"></i></div><div class="small muted">${p.seen} of ${p.total} learned · ${'★'.repeat(p.stars)}${'☆'.repeat(3 - p.stars)}</div>
+      <div class="small muted">${['★ Learn every item in this topic.', '★★ Answer quickly and correctly so your memory lasts about a week.', '★★★ Keep passing reviews over the next few weeks until most items stick for a month or more.', 'Mastered: most items will stick for a month or more.'][p.stars]}</div></div></div>
     ${open ? `<div class="actions">
         ${fresh ? `<a class="btn primary big" href="#/learn/${id}">${p.seen ? 'Learn next' : 'Start learning'} <small>(${Math.min(SS.BATCH, fresh)} new)</small></a>` : ''}
         ${p.seen ? `<a class="btn big ${fresh ? '' : 'primary'}" href="#/review/${id}">Practise ${due ? `<small>(${due} due)</small>` : '<small>(ahead)</small>'}</a>` : ''}
